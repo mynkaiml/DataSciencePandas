@@ -1,73 +1,19 @@
-# DataSciencePandas
+# Pandas practice
 
-This repository contains my hands-on practice and learning work with **Pandas**, focused mainly on understanding **Series** and **DataFrames** using practical examples and Jupyter notebooks.
+These two notebooks explore the difference between a labeled Series and a table of related columns. Each folder contains the local data used by its notebook.
 
-The purpose of this repo is to strengthen my fundamentals in data manipulation and analysis, which are essential for data science and machine learning workflows.
+## Pick a notebook
 
----
+- **[Series](Pandas%20Series/pandas_series.ipynb)** starts with a list of marks and custom labels, then uses subscriber counts, cricket scores and movie records to practice indexing.
+- **[DataFrames](Pandas%20DataFrames/Pandas_dataFrames.ipynb)** starts with coffee sales and works up to filtering Olympic records, deriving columns and exporting a CSV.
 
-## 📂 Repository Structure
+## Run locally
 
-DataSciencePandas/
-│
-├── Pandas Series/
-│ ├── Jupyter notebooks covering Pandas Series concepts
-│
-├── Pandas DataFrames/
-│ ├── Jupyter notebooks covering Pandas DataFrame concepts
-│
-└── README.md
+```bash
+python -m pip install jupyterlab pandas numpy openpyxl
+python -m jupyterlab
+```
 
+Open a notebook in its own folder and run the cells in order. The DataFrames notebook loads one results table from GitHub and reads the local Excel workbook with `openpyxl`. Its export cell writes `olymp_new.csv` in the same folder.
 
----
-
-## 📘 Topics Covered
-
-### Pandas Series
-- Creating Series
-- Indexing and slicing
-- Mathematical and vectorized operations
-- Handling missing values
-- Common Series methods and attributes
-
-### Pandas DataFrames
-- Creating DataFrames
-- Loading data
-- Column and row operations
-- Filtering and conditional selection
-- Handling missing data
-- Basic aggregation and transformations
-
----
-
-## 🎯 Objective
-
-This repository is maintained to:
-- Practice Pandas concepts in a structured way
-- Revise important data manipulation techniques
-- Build a reference for future data science projects
-- Support academic learning and self-study
-
----
-
-## 🛠️ Tools & Technologies
-
-- Python
-- Pandas
-- Jupyter Notebook / Jupyter Lab
-
----
-
-## 🚀 How to Use
-
-1. Clone the repository:
-   ```bash
-   git clone https://github.com/mynkaiml/DataSciencePandas.git
-
-    Navigate to the project directory:
-
-cd DataSciencePandas
-
-Open Jupyter Notebook or Jupyter Lab and explore the notebooks.
-
-Run the cells and modify the code to experiment and learn.
+**Try it.** Change the country and height filters in the DataFrames notebook. Compare the number of matching rows before and after the change.
